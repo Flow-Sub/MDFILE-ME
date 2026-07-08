@@ -28,16 +28,16 @@ export default function Footer() {
           <div className="lg:col-span-4" id="footer-brand-column">
             <div 
               onClick={() => scrollToSection('hero')} 
-              className="flex items-center gap-2 cursor-pointer group mb-4"
+              className="flex items-center cursor-pointer group mb-4"
             >
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-500 to-emerald-400 p-[1px] transition-transform group-hover:scale-105">
-                <div className="flex h-full w-full items-center justify-center rounded-[10px] bg-slate-900">
-                  <Zap className="h-4 w-4 text-emerald-400" />
-                </div>
+              <div className="relative h-11 rounded-xl overflow-hidden border border-slate-900 bg-slate-950 transition-transform duration-300 group-hover:scale-105 shadow-md shadow-slate-950/50">
+                <img 
+                  src="https://plain-eeur-prod-public.komododecks.com/202607/08/pFIZYzZQwfCYZ5yd2gDy/image.jpg" 
+                  alt="Swift Automation" 
+                  className="h-full w-auto object-contain block"
+                  referrerPolicy="no-referrer"
+                />
               </div>
-              <span className="font-display text-lg font-bold tracking-tight text-white">
-                Swift<span className="bg-gradient-to-r from-indigo-400 to-emerald-400 bg-clip-text text-transparent">Automation</span>
-              </span>
             </div>
 
             <p className="font-sans text-xs sm:text-sm text-slate-400 leading-relaxed mb-6">

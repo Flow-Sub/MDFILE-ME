@@ -142,7 +142,7 @@ export default function Hero() {
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
           </span>
           <span className="font-mono text-[11px] font-semibold text-slate-300 uppercase tracking-widest flex items-center gap-1">
-            Now Booking Q3 Projects • <span className="text-emerald-400">Slots Open</span>
+            Active in Riyadh • <span className="text-emerald-400">Accepting Consultations</span>
           </span>
         </motion.div>
 
@@ -176,105 +176,130 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
-          className="w-full max-w-4xl bg-slate-900/40 backdrop-blur-md border border-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl mb-12 relative overflow-hidden"
+          className="w-full max-w-4xl bg-slate-900/40 backdrop-blur-md border border-slate-900 rounded-[2rem] p-4 sm:p-5 shadow-2xl mb-12 relative overflow-hidden"
           id="hero-contact-card"
         >
           {/* Internal subtle background gradient flare */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-[80px] pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-emerald-500/300 rounded-full blur-[80px] pointer-events-none opacity-5" />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
             
             {/* WhatsApp channel */}
             <a 
               href={`https://wa.me/${agencyContactInfo.whatsapp.replace('+', '')}?text=Hi%20Swift%20Automation!%20I'd%20like%20to%20discuss%20a%20project%20for%20my%20business.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col justify-between p-4.5 rounded-2xl bg-emerald-950/10 hover:bg-emerald-950/20 border border-emerald-950 hover:border-emerald-500/40 transition-all duration-300 group cursor-pointer shadow-lg hover:shadow-emerald-950/20"
+              className="group relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/40 border border-emerald-500/15 hover:border-emerald-500/40 hover:bg-emerald-950/10 transition-all duration-300 shadow-xl overflow-hidden cursor-pointer"
               id="hero-contact-whatsapp-link"
               style={{ willChange: "transform" }}
             >
+              {/* Soft visual touch indicator */}
+              <div className="absolute top-0 right-0 w-20 h-20 bg-emerald-500/10 rounded-full blur-xl group-hover:bg-emerald-500/20 transition-all" />
+              
               <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <div className="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400">
-                    <MessageSquare className="h-4.5 w-4.5" />
+                <div className="flex items-center gap-1.5 mb-2.5">
+                  <div className="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 group-hover:scale-105 transition-transform">
+                    <MessageSquare className="h-4 w-4" />
                   </div>
-                  <span className="text-[10px] font-extrabold text-emerald-400 tracking-widest uppercase font-mono">WhatsApp</span>
+                  <span className="text-[9px] font-extrabold text-emerald-400 tracking-widest uppercase font-mono">WhatsApp Chat</span>
                 </div>
-                <span className="text-sm sm:text-base font-extrabold text-white tracking-tight break-all block">
-                  {agencyContactInfo.whatsappFormatted}
-                </span>
+                <h4 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-none">
+                  +966 59 204 5088
+                </h4>
+                <p className="text-[10px] text-slate-400 mt-1.5 font-medium leading-normal">
+                  Direct mobile connection & proposal desk
+                </p>
               </div>
-              <span className="text-[10px] text-emerald-500 font-bold font-mono mt-3 group-hover:text-emerald-400 transition-colors flex items-center gap-1">
-                Chat Instant <ExternalLink className="h-3 w-3" />
-              </span>
+              <div className="mt-3 pt-2.5 border-t border-slate-900/80 flex items-center justify-between text-[10px] font-mono text-emerald-400 font-bold">
+                <span>CHAT INSTANT</span>
+                <ExternalLink className="h-2.5 w-2.5 group-hover:translate-x-0.5 transition-transform" />
+              </div>
             </a>
 
             {/* Email channel */}
             <div 
               onClick={copyEmailToClipboard}
-              className="flex flex-col justify-between p-4.5 rounded-2xl bg-indigo-950/10 hover:bg-indigo-950/20 border border-indigo-950/80 hover:border-indigo-500/40 transition-all duration-300 group cursor-pointer shadow-lg hover:shadow-indigo-950/20"
+              className="group relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/40 border border-indigo-500/15 hover:border-indigo-500/40 hover:bg-indigo-950/10 transition-all duration-300 shadow-xl overflow-hidden cursor-pointer"
               id="hero-contact-email-link"
               style={{ willChange: "transform" }}
             >
+              {/* Soft visual touch indicator */}
+              <div className="absolute top-0 right-0 w-20 h-20 bg-indigo-500/10 rounded-full blur-xl group-hover:bg-indigo-500/20 transition-all" />
+              
               <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <div className="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400">
-                    <Mail className="h-4.5 w-4.5" />
+                <div className="flex items-center gap-1.5 mb-2.5">
+                  <div className="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400 group-hover:scale-105 transition-transform">
+                    <Mail className="h-4 w-4" />
                   </div>
-                  <span className="text-[10px] font-extrabold text-indigo-400 tracking-widest uppercase font-mono">Email Us</span>
+                  <span className="text-[9px] font-extrabold text-indigo-400 tracking-widest uppercase font-mono">Email Inquiry</span>
                 </div>
-                <span className="text-sm sm:text-base font-extrabold text-white tracking-tight break-all block leading-tight">
-                  {agencyContactInfo.email}
-                </span>
+                <h4 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-none break-all">
+                  qayyumabdul84@yahoo.com
+                </h4>
+                <p className="text-[10px] text-slate-400 mt-1.5 font-medium leading-normal">
+                  Detailed specifications & RFPs
+                </p>
               </div>
-              <span className="text-[10px] font-bold font-mono mt-3 transition-colors flex items-center gap-1">
+              <div className="mt-3 pt-2.5 border-t border-slate-900/80 flex items-center justify-between text-[10px] font-mono text-indigo-400 font-bold">
                 {copiedEmail ? (
-                  <span className="text-emerald-400 font-extrabold flex items-center gap-1">
-                    <Check className="h-3 w-3" /> Copied!
+                  <span className="text-emerald-400 flex items-center gap-1 font-extrabold">
+                    <Check className="h-3 w-3" /> COPIED!
                   </span>
                 ) : (
-                  <span className="flex items-center gap-1 text-indigo-400 group-hover:text-indigo-300">
-                    Click to Copy <Copy className="h-3 w-3" />
+                  <span className="flex items-center gap-1 text-indigo-400">
+                    CLICK TO COPY <Copy className="h-2.5 w-2.5" />
                   </span>
                 )}
-              </span>
+              </div>
             </div>
 
             {/* Response speed badge */}
-            <div className="flex flex-col justify-between p-4.5 rounded-2xl bg-slate-900/40 border border-slate-900 shadow-lg">
+            <div className="relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/30 border border-amber-500/10 shadow-xl overflow-hidden">
+              <div className="absolute top-0 right-0 w-20 h-20 bg-amber-500/5 rounded-full blur-xl" />
+              
               <div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center gap-1.5 mb-2.5">
                   <div className="p-1.5 rounded-lg bg-amber-500/10 text-amber-400">
-                    <Clock className="h-4.5 w-4.5" />
+                    <Clock className="h-4 w-4" />
                   </div>
-                  <span className="text-[10px] font-extrabold text-amber-400 tracking-widest uppercase font-mono">Response Speed</span>
+                  <span className="text-[9px] font-extrabold text-amber-400 tracking-widest uppercase font-mono">Response Time</span>
                 </div>
-                <span className="text-sm sm:text-base font-extrabold text-white tracking-tight block">
-                  Under 15 Minutes
-                </span>
+                <h4 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-none">
+                  Under 15 Mins
+                </h4>
+                <p className="text-[10px] text-slate-400 mt-1.5 font-medium leading-normal">
+                  Standard reply window on business days
+                </p>
               </div>
-              <span className="text-[10px] text-slate-500 font-mono mt-3 block">
-                Average reply window
-              </span>
+              <div className="mt-3 pt-2.5 border-t border-slate-900/80 flex items-center justify-between text-[10px] font-mono text-slate-500 font-bold">
+                <span>SERVICE SLA</span>
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+              </div>
             </div>
 
             {/* Location badge */}
-            <div className="flex flex-col justify-between p-4.5 rounded-2xl bg-slate-900/40 border border-slate-900 shadow-lg">
+            <div className="relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/30 border border-rose-500/10 shadow-xl overflow-hidden">
+              <div className="absolute top-0 right-0 w-20 h-20 bg-rose-500/5 rounded-full blur-xl" />
+              
               <div>
-                <div className="flex items-center gap-2 mb-2">
+                <div className="flex items-center gap-1.5 mb-2.5">
                   <div className="p-1.5 rounded-lg bg-rose-500/10 text-rose-400">
-                    <MapPin className="h-4.5 w-4.5" />
+                    <MapPin className="h-4 w-4" />
                   </div>
-                  <span className="text-[10px] font-extrabold text-rose-400 tracking-widest uppercase font-mono">Territory</span>
+                  <span className="text-[9px] font-extrabold text-rose-400 tracking-widest uppercase font-mono">Territory</span>
                 </div>
-                <span className="text-sm sm:text-base font-extrabold text-white tracking-tight block leading-tight">
-                  Riyadh, Saudi Arabia
-                </span>
+                <h4 className="text-sm sm:text-base font-extrabold text-white tracking-tight leading-none">
+                  Riyadh, KSA
+                </h4>
+                <p className="text-[10px] text-slate-400 mt-1.5 font-medium leading-normal">
+                  Local and global client dispatching
+                </p>
               </div>
-              <span className="text-[10px] text-slate-500 font-mono mt-3 block">
-                Arabian Standard Time
-              </span>
+              <div className="mt-3 pt-2.5 border-t border-slate-900/80 flex items-center justify-between text-[10px] font-mono text-slate-500 font-bold">
+                <span>TIMEZONE AST</span>
+                <span className="text-[10px] text-rose-400 font-extrabold">UTC+3</span>
+              </div>
             </div>
 
           </div>

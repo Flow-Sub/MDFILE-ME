@@ -48,21 +48,16 @@ export default function Header() {
         {/* Logo */}
         <div 
           onClick={() => scrollToSection('hero')} 
-          className="flex items-center gap-2 cursor-pointer group"
+          className="flex items-center cursor-pointer group"
           id="header-logo-container"
         >
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-500 to-emerald-400 p-[1px] shadow-md shadow-indigo-500/10 transition-transform group-hover:scale-105">
-            <div className="flex h-full w-full items-center justify-center rounded-[11px] bg-slate-900">
-              <Zap className="h-5 w-5 text-emerald-400 group-hover:text-indigo-400 transition-colors" />
-            </div>
-          </div>
-          <div className="flex flex-col">
-            <span className="font-display text-lg font-bold tracking-tight text-white">
-              Swift<span className="bg-gradient-to-r from-indigo-400 to-emerald-400 bg-clip-text text-transparent">Automation</span>
-            </span>
-            <span className="font-mono text-[9px] text-slate-400 tracking-wider uppercase leading-none">
-              Small Biz Scale
-            </span>
+          <div className="relative h-11 rounded-xl overflow-hidden border border-slate-900 bg-slate-950 transition-transform duration-300 group-hover:scale-105 shadow-md shadow-slate-950/50">
+            <img 
+              src="https://plain-eeur-prod-public.komododecks.com/202607/08/pFIZYzZQwfCYZ5yd2gDy/image.jpg" 
+              alt="Swift Automation" 
+              className="h-full w-auto object-contain block"
+              referrerPolicy="no-referrer"
+            />
           </div>
         </div>
 
@@ -82,28 +77,29 @@ export default function Header() {
 
         {/* Action Controls & Contact Pill */}
         <div className="hidden md:flex items-center gap-3">
-          {/* Quick Contact shortcuts */}
-          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800">
-            <a 
-              href={`https://wa.me/${agencyContactInfo.whatsapp.replace('+', '')}?text=Hi%20Swift%20Automation!%20I'd%20like%20to%20discuss%20a%20project%20for%20my%20business.`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-1 text-emerald-400 hover:text-emerald-300 hover:bg-emerald-950/30 rounded transition-colors"
-              title="Chat on WhatsApp"
-              id="header-shortcut-whatsapp"
-            >
-              <MessageSquare className="h-4 w-4" />
-            </a>
-            <div className="h-4 w-[1px] bg-slate-800" />
-            <a 
-              href={`mailto:${agencyContactInfo.email}?subject=Project%20Inquiry`}
-              className="p-1 text-indigo-400 hover:text-indigo-300 hover:bg-indigo-950/30 rounded transition-colors"
-              title="Send an Email"
-              id="header-shortcut-email"
-            >
-              <Mail className="h-4 w-4" />
-            </a>
-          </div>
+          {/* Quick WhatsApp Chat Button */}
+          <a 
+            href={`https://wa.me/${agencyContactInfo.whatsapp.replace('+', '')}?text=Hi%20Swift%20Automation!%20I'd%20like%20to%20discuss%20a%20project%20for%20my%20business.`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-950/25 hover:bg-emerald-950/45 border border-emerald-900/40 hover:border-emerald-500/60 text-emerald-400 text-xs font-semibold font-mono transition-all duration-300 shadow-md shadow-emerald-950/20 active:scale-95 cursor-pointer"
+            title="Chat on WhatsApp"
+            id="header-shortcut-whatsapp"
+          >
+            <MessageSquare className="h-3.5 w-3.5" />
+            <span>Chat</span>
+          </a>
+
+          {/* Quick Email Button */}
+          <a 
+            href={`mailto:${agencyContactInfo.email}?subject=Project%20Inquiry`}
+            className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-950/25 hover:bg-indigo-950/45 border border-indigo-900/40 hover:border-indigo-500/60 text-indigo-400 text-xs font-semibold font-mono transition-all duration-300 shadow-md shadow-indigo-950/20 active:scale-95 cursor-pointer"
+            title="Send an Email"
+            id="header-shortcut-email"
+          >
+            <Mail className="h-3.5 w-3.5" />
+            <span>Email</span>
+          </a>
 
           <button
             onClick={() => scrollToSection('estimator')}
