@@ -156,6 +156,8 @@ export default function Footer() {
                 <Mail className="h-4.5 w-4.5 text-indigo-400 shrink-0 mt-0.5" />
                 <a 
                   href={`mailto:${agencyContactInfo.email}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-white transition-colors break-all"
                 >
                   {agencyContactInfo.email}

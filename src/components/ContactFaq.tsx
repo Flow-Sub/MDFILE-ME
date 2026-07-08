@@ -316,8 +316,16 @@ ${clientGoal || 'Discussing custom digital growth'}`;
                   <span>Avg reply: ~15m</span>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <Phone className="h-3.5 w-3.5 text-indigo-400" />
-                  <span>Call direct: {agencyContactInfo.phone}</span>
+                  <Phone className="h-3.5 w-3.5 text-indigo-400 font-bold" />
+                  <span>Call direct: </span>
+                  <a 
+                    href={`tel:${agencyContactInfo.phone.replace(/\s+/g, '')}`} 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="text-indigo-400 hover:underline hover:text-indigo-300 font-semibold transition-colors"
+                  >
+                    {agencyContactInfo.phone}
+                  </a>
                 </div>
               </div>
 

@@ -78,6 +78,32 @@ export default function Hero() {
         {/* Tech grid intersection nodes (small details) */}
         <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#6366f1_1px,transparent_1px)] [background-size:2rem_2rem]" />
 
+        {/* Ambient Glowing Glob / Morphing Orb (Uiverse by david_7366) */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-0 opacity-[0.32] hidden md:block select-none">
+          <div className="loader" style={{ '--size': 6.5 } as React.CSSProperties}>
+            <div className="loader-inner">
+              <div className="blob b1"></div>
+              <div className="blob b2"></div>
+              <div className="blob b3"></div>
+              <div className="blob b4"></div>
+              <div className="blob b5"></div>
+            </div>
+          </div>
+        </div>
+
+        {/* Smaller Mobile Ambient Glob */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-0 opacity-[0.42] md:hidden select-none">
+          <div className="loader" style={{ '--size': 3.5 } as React.CSSProperties}>
+            <div className="loader-inner">
+              <div className="blob b1"></div>
+              <div className="blob b2"></div>
+              <div className="blob b3"></div>
+              <div className="blob b4"></div>
+              <div className="blob b5"></div>
+            </div>
+          </div>
+        </div>
+
         {/* Floating tech nodes */}
         <motion.div
           animate={{
@@ -218,8 +244,10 @@ export default function Hero() {
             </a>
 
             {/* Email channel */}
-            <div 
-              onClick={copyEmailToClipboard}
+            <a 
+              href={`mailto:${agencyContactInfo.email}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/40 border border-indigo-500/15 hover:border-indigo-500/40 hover:bg-indigo-950/10 transition-all duration-300 shadow-xl overflow-hidden cursor-pointer"
               id="hero-contact-email-link"
               style={{ willChange: "transform" }}
@@ -242,17 +270,11 @@ export default function Hero() {
                 </p>
               </div>
               <div className="mt-3 pt-2.5 border-t border-slate-900/80 flex items-center justify-between text-[10px] font-mono text-indigo-400 font-bold">
-                {copiedEmail ? (
-                  <span className="text-emerald-400 flex items-center gap-1 font-extrabold">
-                    <Check className="h-3 w-3" /> COPIED!
-                  </span>
-                ) : (
-                  <span className="flex items-center gap-1 text-indigo-400">
-                    CLICK TO COPY <Copy className="h-2.5 w-2.5" />
-                  </span>
-                )}
+                <span className="flex items-center gap-1 text-indigo-400">
+                  OPEN EMAIL CLIENT <ExternalLink className="h-2.5 w-2.5" />
+                </span>
               </div>
-            </div>
+            </a>
 
             {/* Response speed badge */}
             <div className="relative flex flex-col justify-between p-4.5 rounded-3xl bg-slate-900/30 border border-amber-500/10 shadow-xl overflow-hidden">

@@ -9,6 +9,7 @@ import Hero from './components/Hero';
 import TechPillars from './components/TechPillars';
 import Services from './components/Services';
 import UvpBento from './components/UvpBento';
+import LiveSandbox from './components/LiveSandbox';
 import InteractiveEstimator from './components/InteractiveEstimator';
 import ContactFaq from './components/ContactFaq';
 import Footer from './components/Footer';
@@ -31,6 +32,9 @@ export default function App() {
 
         {/* Section 3: Value Propositions (Bento Grid) */}
         <UvpBento />
+
+        {/* Section 3.5: Immersive Live Interactive Engine Simulator */}
+        {/* <LiveSandbox /> */}
 
         {/* Section 4: Dynamic Project Estimator & Implementation Roadmap */}
         <InteractiveEstimator />

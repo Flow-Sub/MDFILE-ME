@@ -93,6 +93,8 @@ export default function Header() {
           {/* Quick Email Button */}
           <a 
             href={`mailto:${agencyContactInfo.email}?subject=Project%20Inquiry`}
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-950/25 hover:bg-indigo-950/45 border border-indigo-900/40 hover:border-indigo-500/60 text-indigo-400 text-xs font-semibold font-mono transition-all duration-300 shadow-md shadow-indigo-950/20 active:scale-95 cursor-pointer"
             title="Send an Email"
             id="header-shortcut-email"
@@ -173,6 +175,8 @@ export default function Header() {
               </a>
               <a 
                 href={`mailto:${agencyContactInfo.email}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 p-3 rounded-xl bg-indigo-950/30 border border-indigo-900/50 text-indigo-400 font-semibold text-sm active:bg-indigo-900/40 transition-all"
               >
                 <Mail className="h-4 w-4" />
