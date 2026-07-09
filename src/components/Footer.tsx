@@ -5,7 +5,7 @@
 
 import React from 'react';
 import { agencyContactInfo } from '../data';
-import { Zap, MessageSquare, Mail, MapPin, Globe, Github, Linkedin, Twitter } from 'lucide-react';
+import { Zap, MessageSquare, Mail, MapPin, Globe, Github, Linkedin, Facebook, Instagram } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -65,13 +65,22 @@ export default function Footer() {
                 <Linkedin className="h-4.5 w-4.5" />
               </a>
               <a 
-                href={agencyContactInfo.socials.twitter} 
+                href={agencyContactInfo.socials.facebook} 
                 target="_blank" 
                 rel="noreferrer" 
                 className="h-9 w-9 flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-all"
-                title="Twitter"
+                title="Facebook"
               >
-                <Twitter className="h-4.5 w-4.5" />
+                <Facebook className="h-4.5 w-4.5" />
+              </a>
+              <a 
+                href={agencyContactInfo.socials.instagram} 
+                target="_blank" 
+                rel="noreferrer" 
+                className="h-9 w-9 flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-all"
+                title="Instagram"
+              >
+                <Instagram className="h-4.5 w-4.5" />
               </a>
             </div>
           </div>

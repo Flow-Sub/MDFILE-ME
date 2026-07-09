@@ -14,8 +14,9 @@ export const agencyContactInfo = {
   hours: 'Sun - Thu, 9 AM - 6 PM AST',
   socials: {
     github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
-    twitter: 'https://twitter.com'
+    linkedin: 'https://www.linkedin.com/in/abdulqayyummba?utm_source=share_via&utm_content=profile&utm_medium=member_android',
+    facebook: 'https://www.facebook.com/share/1JkswXy9Eg/',
+    instagram: 'https://www.instagram.com/swiftautomates?igsh=ZHFsZ250M3duZXZy'
   }
 };
 
