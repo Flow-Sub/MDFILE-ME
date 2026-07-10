@@ -30,9 +30,9 @@ export default function Footer() {
               onClick={() => scrollToSection('hero')} 
               className="flex items-center cursor-pointer group mb-4"
             >
-              <div className="relative h-11 rounded-xl overflow-hidden border border-slate-900 bg-slate-950 transition-transform duration-300 group-hover:scale-105 shadow-md shadow-slate-950/50">
+              <div className="relative h-14 rounded-xl overflow-hidden border border-slate-900 bg-slate-950 transition-transform duration-300 group-hover:scale-105 shadow-md shadow-slate-950/50">
                 <img 
-                  src="https://plain-eeur-prod-public.komododecks.com/202607/08/pFIZYzZQwfCYZ5yd2gDy/image.jpg" 
+                  src="https://plain-eeur-prod-public.komododecks.com/202607/10/CqnmwZXNMIOZDoE3nIlj/image.png" 
                   alt="Swift Automation" 
                   className="h-full w-auto object-contain block"
                   referrerPolicy="no-referrer"
