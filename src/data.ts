@@ -159,38 +159,20 @@ export const TESTIMONIALS: Testimonial[] = [
 export const FAQS_DATA: FaqItem[] = [
   {
     id: 'f1',
-    question: 'How do we get started and what is the process?',
-    answer: 'We start with a quick 15-minute phone call or WhatsApp message exchange to understand your business goals. After that, we send you a clear, fixed-price PDF proposal detailing what we will build, how long it will take, and the exact cost. Once agreed, we create a private feedback link where you can watch us build your project week-by-week.',
-    category: 'process'
-  },
-  {
-    id: 'f2',
-    question: 'How much do your services cost? Do you charge monthly retainer fees?',
-    answer: 'We believe small businesses deserve transparent pricing. Most of our projects are fixed-cost one-time fees (e.g., $1,500 to $3,500 for high-performance websites or automation setups) so you know exactly what you are investing. We only charge monthly if you request active hosting, ongoing SEO optimization, or continuous web scraping pipelines.',
-    category: 'pricing'
-  },
-  {
-    id: 'f3',
-    question: 'What is web scraping, and is it legal for my business to use?',
-    answer: 'Web scraping is the automated extraction of public information from websites (like directory lists, competitor pricing, or real estate listings). It is 100% legal provided we extract publicly accessible data, respect terms of service, and do not crash the target servers. It is the fastest way for small businesses to build highly targeted B2B prospect databases.',
+    question: 'What services do you offer?',
+    answer: 'We provide AI-powered automation, custom web and app development, workflow automation, web scraping, and Local SEO services.',
     category: 'services'
   },
   {
-    id: 'f4',
-    question: 'How long does a typical project take to go live?',
-    answer: 'Speed is one of our unique value propositions. High-conversion landing pages, workflow automations, and scraping systems are usually ready for your feedback in 7-14 business days. Complex custom mobile apps or full database portals take between 4-6 weeks.',
+    id: 'f2',
+    question: 'Do you create chatbots?',
+    answer: 'Yes, we build smart chatbots like Delyt for WhatsApp, Instagram, and other platforms.',
+    category: 'services'
+  },
+  {
+    id: 'f3',
+    question: 'Where are you based?',
+    answer: 'We are active in Riyadh and help businesses in Saudi Arabia and globally.',
     category: 'process'
-  },
-  {
-    id: 'f5',
-    question: 'Do you work with businesses outside the United States?',
-    answer: 'Yes! We collaborate with small businesses and agency partners across the globe. Since we manage all communications through modern platforms like WhatsApp, email, and Google Meet, time zones are never an issue.',
-    category: 'general'
-  },
-  {
-    id: 'f6',
-    question: 'Do we own the code and data once the project is finished?',
-    answer: 'Absolutely. Unlike large agencies that lock you into proprietary platforms, we provide complete ownership of the source code, databases, scraping scripts, and automation recipes. Everything is transferred directly to your Google, GitHub, or server accounts upon project delivery.',
-    category: 'general'
   }
 ];

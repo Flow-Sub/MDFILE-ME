@@ -41,7 +41,7 @@ export default function Footer() {
             </div>
 
             <p className="font-sans text-xs sm:text-sm text-slate-400 leading-relaxed mb-6">
-              A highly dedicated development & data engineering agency helping physical and service-based small businesses outpace enterprise competition through fast web platforms, bespoke apps, automation, and targeted local SEO.
+              Swift Automate is a digital agency that helps small businesses grow. We build custom automation tools, websites, mobile apps, and help you get found on Google (SEO). Our special chatbot Delyt answers customers on WhatsApp and Instagram
             </p>
 
             {/* Social Icons */}

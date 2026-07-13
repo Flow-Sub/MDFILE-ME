@@ -180,7 +180,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05] text-white mb-6"
           >
-            We build custom{' '}
+            Swift Automats build custom{' '}
             <span className="bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">
               apps, websites, and automations
             </span>{' '}
